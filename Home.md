@@ -3,5 +3,5 @@
 ## 1. [Stack](https://github.com/GitKangJi/Study/wiki/Data-Structure---Stack)
 ## 2. [Queue](https://github.com/GitKangJi/Study/wiki/Data-Structure---Queue)
 ## 3. [List](https://github.com/GitKangJi/Study/wiki/Data-Structure-List)
-## 4. Tree
+## 4. [Tree](https://github.com/GitKangJi/Study/wiki/Data-Structure-Tree)
 ## 5. Graph
