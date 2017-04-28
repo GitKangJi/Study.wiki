@@ -10,4 +10,4 @@ WAS대부분 자바 기반이다. WAS의 기본적인 기능은 프로그램 실
 
 ## 3. 종류
 
-Apache Tomcat, Resin, JRun 등등
+Apache Tomcat, JETTY(Very fast), nginx(High-performance), Resin, JRun
