@@ -10,5 +10,5 @@
 
 ## 3. 종류
 
-IIS, apache, WebtoB 등등
+IIS, apache, nginx, WebtoB 등등
 
